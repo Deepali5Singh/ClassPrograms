@@ -12,11 +12,11 @@ public class Restaurant{
         int total = price1 + price2 + price3;
         System.out.println("total price of three items is " + total);
     }
-    public static void main(String[] args){
-        Restaurant obj = new Restaurant();
-        Scanner scan = new Scanner(System.in);
-        String name = scan.nextLine();
-        int price1 = scan.nextInt();
+    public static void main(String[] args){ // by using scanner class we are taking user input
+        Restaurant obj = new Restaurant(); // creating object
+        Scanner scan = new Scanner(System.in); // creating scanner object for user input
+        String name = scan.nextLine(); // user input full name with the spaces
+        int price1 = scan.nextInt(); // user input as a integer
         int price2 = scan.nextInt();
         int price3 = scan.nextInt();
         obj.displayCustomer(name);
