@@ -15,7 +15,7 @@ public static void main(String[] args){
 
     Scanner scan = new Scanner(System.in);
 
-    arr1[5] = scan.nextInt();
+    arr1[1] = scan.nextInt();// by this we can take individual index input;
     System.out.println(arr1[0]);
     System.out.println(arr1[1]);
     System.out.println(arr1[2]);
